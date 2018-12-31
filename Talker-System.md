@@ -9,4 +9,7 @@ Templates in the Talker system are the foundation of everything else. They are s
 * "!#" will pick a random number from 0 to INTEGER.MAX_VALUE.
 * "!%" will pick a random percentage.
 
-Knowing this, we can now create an example template for mechapod. Either by entering "[PREFIX] add template begone !n" into a channel on a server that your mechapod instance is connected to or by simply entering "begone !n" into the "templates.txt" one can easily add new data into the Talker system. NOTE: using the Discord method is recommended because it causes a reload of all the data in the affected file into memory where as doing it through the file system requires the instance be restarted.
+Knowing this, we can now create an example template for mechapod. Either by entering ``[PREFIX] add template begone !n`` into a channel on a server that your mechapod instance is connected to or by simply entering ``begone !n`` into the ``templates.txt`` one can easily add new data into the Talker system. NOTE: using the Discord method is recommended because it causes a reload of all the data in the affected file into memory where as doing it through the file system requires the instance be restarted.
+
+## Time to get creative!
+The best part about this system is how it lends itself to making jokes out of ordinary sentences. Try your luck, once you get a couple good templates mixed in there everyone will be on the edge of their seat waiting to see what will come out of the funny little robot next!
